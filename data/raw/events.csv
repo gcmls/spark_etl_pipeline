@@ -1,0 +1,9 @@
+event_time,user_id,session_id,event_name,value
+2024-01-01 10:00:00,u1,s1,page_view,
+2024-01-01 10:01:00,u1,s1,click,
+2024-01-01 10:02:00,u1,s1,purchase,29.9
+2024-01-01 12:00:00,u2,s2,page_view,
+2024-01-01 12:05:00,u2,s2,click,
+2024-01-02 09:00:00,u1,s3,page_view,
+2024-01-02 09:03:00,u1,s3,purchase,10.0
+2024-01-02 14:00:00,u3,s4,page_view,
